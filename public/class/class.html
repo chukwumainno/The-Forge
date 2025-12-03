@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class List • THE FORGE</title>
+
+    <style>
+      body {
+        margin: 0;
+        background: #ffffff;
+        font-family: Inter, Arial, sans-serif;
+        color: #222;
+      }
+
+      /* HEADER */
+      .forge-header {
+        width: 100%;
+        background: #ffffff;
+        padding: 14px 22px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        position: sticky;
+        top: 0;
+        z-index: 50;
+      }
+      .forge-header h1 {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 700;
+      }
+      .forge-logo {
+        width: 46px;
+        height: 46px;
+        border-radius: 8px;
+        object-fit: cover;
+      }
+
+      /* PAGE TITLE */
+      .page-title {
+        padding: 26px 22px 12px;
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      /* CLASS LIST TABLE */
+      .table-container {
+        margin: 0 22px;
+        background: #fff;
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        overflow-x: auto;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 6px;
+      }
+
+      th,
+      td {
+        padding: 14px;
+        text-align: left;
+        font-size: 15px;
+      }
+
+      th {
+        background: #f5f5f5;
+        font-weight: 700;
+      }
+
+      tr:nth-child(even) {
+        background: #fafafa;
+      }
+
+      tr:hover {
+        background: #f0f0f0;
+      }
+
+      /* BUTTON */
+      .btn {
+        padding: 10px 18px;
+        background: #b55b20;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+
+      .btn:hover {
+        background: #9b4a1c;
+      }
+
+      @media (max-width: 600px) {
+        .page-title {
+          font-size: 20px;
+        }
+        th,
+        td {
+          padding: 10px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="forge-header">
+      <h1>THE FORGE</h1>
+      <img
+        src="/mnt/data/4ce48626-7752-47e1-9365-c346c53d930a.jpeg"
+        class="forge-logo"
+        alt="logo"
+      />
+    </header>
+
+    <!-- PAGE TITLE -->
+    <div class="page-title">Class List</div>
+
+    <!-- TABLE -->
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Class</th>
+            <th>Level</th>
+            <th>Students</th>
+            <th>Class Teacher</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Materials Science 101</td>
+            <td>400 Level</td>
+            <td>115</td>
+            <td>Dr. A. Johnson</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+
+          <tr>
+            <td>Materials Thermodynamics</td>
+            <td>400 Level</td>
+            <td>155</td>
+            <td>Prof. M. Bello</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+
+          <tr>
+            <td>Metallurgy</td>
+            <td>400 Level</td>
+            <td>115</td>
+            <td>Dr. Okafor</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+
+          <tr>
+            <td>Engineering Ceramics</td>
+            <td>400 Level</td>
+            <td>118</td>
+            <td>Prof. Adeyemi</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+          <tr>
+            <td>Engineering Ceramics</td>
+            <td>400 Level</td>
+            <td>118</td>
+            <td>Prof. Adeyemi</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+          <tr>
+            <td>Engineering Ceramics</td>
+            <td>400 Level</td>
+            <td>118</td>
+            <td>Prof. Adeyemi</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+          <tr>
+            <td>Engineering Ceramics</td>
+            <td>400 Level</td>
+            <td>118</td>
+            <td>Prof. Adeyemi</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+          <tr>
+            <td>Engineering Ceramics</td>
+            <td>400 Level</td>
+            <td>118</td>
+            <td>Prof. Adeyemi</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+          <tr>
+            <td>Engineering Ceramics</td>
+            <td>400 Level</td>
+            <td>118</td>
+            <td>Prof. Adeyemi</td>
+            <td><button class="btn">View</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forge Settings</title>
+    <link rel="stylesheet" href="./set.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <img
+        src="../WhatsApp_Image_2025-12-02_at_05.04.19-removebg-preview.png"
+        alt="Forge Logo"
+      />
+      <h2>The Forge AI</h2>
+      <div class="side-links">
+        <a href="chat.html">Chat</a>
+        <a href="settings.html" class="active">Settings</a>
+        <a href="#">Saved</a>
+        <a href="#">Help</a>
+      </div>
+    </div>
+
+    <!-- Settings Content -->
+    <div class="settings-area">
+      <h1>Account Settings</h1>
+
+      <!-- Profile -->
+      <div class="setting-card">
+        <h2>Profile</h2>
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Your name" />
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your email" />
+      </div>
+
+      <!-- Password -->
+      <div class="setting-card">
+        <h2>Password</h2>
+        <label for="currentPassword">Current Password</label>
+        <input
+          type="password"
+          id="currentPassword"
+          placeholder="Current password"
+        />
+        <label for="newPassword">New Password</label>
+        <input type="password" id="newPassword" placeholder="New password" />
+        <button id="changePasswordBtn">Change Password</button>
+      </div>
+
+      <!-- Preferences -->
+      <div class="setting-card">
+        <h2>Preferences</h2>
+        <label class="switch">
+          <input type="checkbox" id="themeToggle" />
+          <span class="slider round"></span>
+        </label>
+        <span id="themeLabel">Light Mode</span>
+        <br /><br />
+        <label class="switch">
+          <input type="checkbox" id="notifToggle" checked />
+          <span class="slider round"></span>
+        </label>
+        <span>Enable notifications</span>
+      </div>
+
+      <!-- Logout -->
+
+      <div class="setting-card">
+        <button id="logoutBtn">Log Out</button>
+      </div>
+    </div>
+
+    <script src="./set.js"></script>
+  </body>
+</html>

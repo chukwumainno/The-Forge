@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Responsive Dashboard</title>
+  </head>
+  <link rel="stylesheet" href="./dashboard.css" />
+  <body>
+    <header class="forge-header">
+      <div class="header-left">
+        <h1 id="welcome">THE FORGE</h1>
+      </div>
+
+      <div class="header-right">
+        <img
+          src="../WhatsApp_Image_2025-12-02_at_05.04.19-removebg-preview.png"
+          class="forge-logo"
+          alt="Logo"
+        />
+      </div>
+    </header>
+
+    <div class="app" id="app">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <img
+            src="../WhatsApp_Image_2025-12-02_at_05.04.19-removebg-preview.png"
+            alt="Logo"
+          />
+          <div>
+            <h1>THE FORGE</h1>
+            <div style="font-size: 12px; color: #9a9a9a">Admin Panel</div>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li>
+              <a href="#"><span class="icon">🏠</span> Home</a>
+            </li>
+            <li>
+              <a href="../attendance/atend.html"><span class="icon">🧾</span> Attendance</a>
+            </li>
+            <li>
+              <a href="../class/class.html"
+                ><span class="icon">📚</span> Class List</a
+              >
+            </li>
+            <li>
+              <a href="../time/time.html"><span class="icon">📆</span> Timetable</a>
+            </li>
+            <li>
+              <a href="#"><span class="icon">📝</span> Exam</a>
+            </li>
+            <li>
+              <a href="../new/new.html"><span class="icon">🔔</span> News</a>
+            </li>
+            <li>
+              <a href="../settings/set.html"><span class="icon">⚙️</span> Settings</a>
+            </li>
+          </ul>
+        </nav>
+        <div style="margin-top: auto; font-size: 13px; color: #aaa">
+          OAU • Association of Materials Science
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="topbar">
+          <div style="display: flex; gap: 12px; align-items: center">
+            <button class="hambtn" id="hambtn">☰</button>
+            <div class="searchwrap">
+              <img
+                class="logo-small"
+                src="../WhatsApp_Image_2025-12-02_at_05.04.19-removebg-preview.png"
+                alt="logo"
+              />
+              <div class="search">
+                <input
+                  type="search"
+                  placeholder="Search..."
+                  aria-label="Search"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="avatar">
+            <div style="text-align: right">
+              <div style="font-weight: 700; color: #fff">Admin</div>
+              <div style="font-size: 13px; color: #ffdca8">Jason Statham</div>
+            </div>
+            <img
+              src="../WhatsApp_Image_2025-12-02_at_05.04.19-removebg-preview.png"
+              alt="avatar"
+            />
+          </div>
+        </div>
+
+        <section class="welcome">
+          <div>
+            <h2>Dashboard</h2>
+            <p style="margin-top: 8px; color: #666">
+              Overview of the main sections and quick actions.
+            </p>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: center">
+            <button class="btn" onclick="alert('Create new item')">New</button>
+            <button
+              class="btn"
+              style="
+                background: transparent;
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                color: #fff;
+              "
+            >
+              Share
+            </button>
+          </div>
+        </section>
+
+        <section class="grid" aria-label="dashboard-cards">
+          <!-- Recreate icon cards similar to reference image -->
+          <div class="tile">
+            <div
+              class="glyph"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  var(--accent1),
+                  var(--accent2)
+                );
+                color: #fff;
+              "
+            >
+              A
+            </div>
+            <div><a href="../attendance/atend.html"><strong>Attendance</strong></a><small>Track presence</small></div>
+          </div>
+          <div class="tile">
+            <div
+              class="glyph"
+              style="
+                background: linear-gradient(135deg, #2db3a3, #2d9db3);
+                color: #fff;
+              "
+            ></div>
+            <div>
+              <a href="../class/class.html"><strong>Class List</strong></a
+              ><small>Manage classes</small>
+            </div>
+          </div>
+          <div class="tile">
+            <div
+              class="glyph"
+              style="
+                background: linear-gradient(135deg, #a84bd6, #c36bd3);
+                color: #fff;
+              "
+            >
+              T
+            </div>
+            <div><a href="../time/time.html"><strong>Timetable</strong><small></small></a>Schedule view</small></div>
+          </div>
+          <div class="tile">
+            <div
+              class="glyph"
+              style="
+                background: linear-gradient(135deg, #4db3ff, #4da3ff);
+                color: #fff;
+              "
+            >
+              E
+            </div>
+            <div><strong>Exam</strong><small>Exam management</small></div>
+          </div>
+          <div class="tile">
+            <div
+              class="glyph"
+              style="
+                background: linear-gradient(135deg, #e9b84a, #d8842a);
+                color: #fff;
+              "
+            >
+              N
+            </div>
+            <div><a href="../new/new.html"><strong>News</strong></a><small>Announcements</small></div>
+          </div>
+          <div class="tile">
+            <div
+              class="glyph"
+              style="
+                background: linear-gradient(135deg, #6bd27b, #2fa85a);
+                color: #fff;
+              "
+            >
+              H
+            </div>
+            <div><strong>MSE AI BOT</strong><a href="../AI  BOT/frontend/bot.html"><small>Research</small></a></div>
+          </div>
+        </section>
+
+        <section class="metrics" aria-label="metrics">
+          <div class="metric">
+            <h3 id="metric1">1,242</h3>
+            <p>Active Students</p>
+          </div>
+          <div class="metric">
+            <h3 id="metric2">32</h3>
+            <p>Classes Today</p>
+          </div>
+          <div class="metric">
+            <h3 id="metric3">8</h3>
+            <p>Upcoming Exams</p>
+          </div>
+        </section>
+
+        <div class="right-column">
+          <div class="floating-card">
+            <img
+              src="../WhatsApp_Image_2025-12-02_at_05.04.19-removebg-preview.png"
+              alt="style"
+            />
+            <h1>THE FORGE</h1>
+            <p style="color: #666; margin-bottom: 18px">
+              Sign in for full access. This UI matches the visual style
+              provided.
+            </p>
+            <a class="btn" href="../Login/login.html">Login</a>
+          </div>
+        </div>
+
+        <footer>
+          Built with only HTML, CSS &amp; JavaScript • Fully responsive
+        </footer>
+      </main>
+    </div>
+    <footer class="dashboard-footer">
+      <div class="footer-left">
+        <img
+          src="../WhatsApp_Image_2025-12-02_at_05.04.19-removebg-preview.png"
+          alt="Logo"
+          class="footer-logo"
+        />
+        <span>THE FORGE • </span>
+      </div>
+
+      <div class="footer-right">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </div>
+    </footer>
+<script src="./dashboard.js"></script>
+   
+  </body>
+</html>

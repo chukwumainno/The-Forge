@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": "f816",
+      "name": "chukwuma",
+      "email": "chukwumanwafor485@gmail.com",
+      "matric": "MSE/2021/072",
+      "password": "Chuks12@"
+    },
+    {
+      "id": "5e30",
+      "name": "Coke",
+      "email": "kityy4539@gmail.com",
+      "matric": "MSE/2020/22",
+      "password": "chukwum9"
+    },
+    {
+      "id": "8755",
+      "name": "Coke",
+      "email": "test@example.com",
+      "matric": "MSE/2021/071",
+      "password": "gugguh2"
+    },
+    {
+      "id": "e99b",
+      "name": "Fanta",
+      "email": "Livanbre@gmail.com",
+      "matric": "MSE/2021/112",
+      "password": "sagfnrdm1"
+    },
+    {
+      "id": "0dee",
+      "name": "Juice Dow",
+      "email": "sucessnwafor9@gmail.com",
+      "matric": "MSE/2022/11",
+      "password": "dndnxbmmm2"
+    },
+    {
+      "id": "9e81",
+      "name": "Juicy Juice",
+      "email": "Chukwumainno79@gmail.com",
+      "matric": "MSE/2020/17",
+      "password": "fgbmgmgn12"
+    },
+    {
+      "id": "0e21",
+      "name": "ayo",
+      "email": "small@gmail.com",
+      "matric": "MSE/2023/111",
+      "password": "wwssdecwrero22"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+:root {
+  --accent1: #b55b20; /* brown/orange from style guide */
+  --accent2: #9b4a1c;
+  --muted: #f3f3f3;
+  --card: #ffffff;
+  --sidebar: #2f2f33;
+  --text: #222;
+  --rounded: 14px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  --radius-lg: 18px;
+  --glass: rgba(255, 255, 255, 0.6);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+/* page background matching style image (brown gradient) */
+
+margin: 0;
+min-height: 100vh;
+background: #ffffff;
+color: var(--text);
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+display: flex;
+align-items: stretch;
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #ffffff; /* white background */
+  color: var(--text);
+  display: flex;
+  flex-direction: column; /* stack top → bottom */
+}
+/* ======= FORGE HEADER ======= */
+.forge-header {
+  width: 100%;
+  background: #ffffff;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 100;
+}
+
+.forge-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+  letter-spacing: 1px;
+}
+
+.forge-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Container for whole app */
+.app {
+  width: 100%;
+  max-width: 1400px;
+  margin: 32px auto;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 28px;
+  padding: 28px;
+}
+
+/* Sidebar */
+.sidebar {
+  background: linear-gradient(180deg, #26272a, #2f2f33);
+  border-radius: var(--radius-lg);
+  padding: 20px 14px;
+  color: #cfcfcf;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+}
+.brand img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+}
+.brand h1 {
+  font-size: 18px;
+  margin: 0;
+  color: #fff;
+  font-weight: 700;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover {
+  background: rgba(255, 255, 255, 0.03);
+  color: #fff;
+}
+nav a .icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main panel */
+.main {
+  background: transparent; /* let the outer gradient show */
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.searchwrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.searchwrap img.logo-small {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.search input {
+  border: 0;
+  outline: 0;
+  font-size: 15px;
+  padding: 6px 8px;
+  background: transparent;
+  width: 420px;
+}
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.avatar img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Welcome header */
+.welcome {
+  background: var(--card);
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.welcome h2 {
+  margin: 0;
+  font-size: 22px;
+  color: var(--text);
+}
+.welcome p {
+  margin: 0;
+  color: #666;
+}
+
+/* grid of tiles similar to the reference */
+.grid {
+  margin-top: 6px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.tile {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.tile .glyph {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+}
+.tile small {
+  display: block;
+  color: #666;
+  margin-top: 6px;
+}
+
+/* larger metrics row beneath */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 6px;
+}
+.metric {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+.metric h3 {
+  margin: 0;
+  font-size: 28px;
+}
+.metric p {
+  margin: 8px 0 0;
+  color: #666;
+}
+
+/* right column (for smaller screens becomes stacked) */
+.right-column {
+  grid-column: 1/-1; /* occupy full width on small screens */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 6px;
+}
+
+/* floating login-style card like style guide center (optional) */
+.floating-card {
+  width: 380px;
+  background: var(--card);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.floating-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 6px;
+}
+.floating-card h1 {
+  margin: 8px 0 18px;
+  font-size: 22px;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 10px;
+  background: var(--accent1);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* Responsive behaviors */
+@media (max-width: 1000px) {
+  .app {
+    grid-template-columns: 220px 1fr;
+    padding: 18px;
+    gap: 16px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .app {
+    grid-template-columns: 1fr;
+    padding: 14px;
+    margin: 18px;
+  }
+  .sidebar {
+    position: fixed;
+    left: -320px;
+    top: 20px;
+    bottom: 20px;
+    z-index: 40;
+    transition: all 0.28s ease;
+  }
+  .sidebar.open {
+    left: 12px;
+  }
+  .search input {
+    width: 140px;
+  }
+  .grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .metrics {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .floating-card {
+    width: 100%;
+  }
+}
+
+/* small helpers */
+.hambtn {
+  display: none;
+  background: transparent;
+  border: 0;
+  color: #fff;
+  font-size: 22px;
+}
+@media (max-width: 760px) {
+  .hambtn {
+    display: inline-block;
+  }
+}
+
+footer {
+  color: #eee;
+  text-align: center;
+  margin-top: 18px;
+}
+
+/* ------------------ DASHBOARD FOOTER ------------------ */
+
+.dashboard-footer {
+  width: 100%;
+  margin-top: 40px;
+  padding: 20px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #ffffff;
+  border-top: 1px solid #e5e5e5;
+
+  color: #555;
+  font-size: 14px;
+}
+
+.dashboard-footer .footer-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-logo {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.dashboard-footer .footer-right {
+  display: flex;
+  gap: 20px;
+}
+
+.dashboard-footer .footer-right a {
+  text-decoration: none;
+  color: #444;
+  transition: 0.2s ease;
+}
+
+.dashboard-footer .footer-right a:hover {
+  color: #ff8c2b;
+}
+
+/* Mobile responsive */
+@media (max-width: 700px) {
+  .dashboard-footer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

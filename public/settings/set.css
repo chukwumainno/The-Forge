@@ -1,0 +1,178 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  display: flex;
+  min-height: 100vh;
+  background: #f0f0f0;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #ffffff;
+  border-right: 1px solid #ddd;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.sidebar img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.side-links a {
+  display: block;
+  padding: 12px 10px;
+  margin-bottom: 10px;
+  color: #333;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.side-links a:hover,
+.side-links a.active {
+  background: #0047b3;
+  color: white;
+}
+
+/* Settings area */
+.settings-area {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.settings-area h1 {
+  margin-bottom: 20px;
+}
+
+.setting-card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.setting-card h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.setting-card label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.setting-card input[type="text"],
+.setting-card input[type="email"],
+.setting-card input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+.setting-card button {
+  padding: 12px 20px;
+  background: #0047b3;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.setting-card button:hover {
+  background: #003b99;
+}
+
+/* Toggle switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+  margin-right: 10px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background-color: #ccc;
+  border-radius: 34px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #0047b3;
+}
+
+input:checked + .slider:before {
+  transform: translateX(24px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .side-links a {
+    margin-bottom: 0;
+    margin-right: 10px;
+  }
+
+  .settings-area {
+    padding: 20px;
+  }
+}

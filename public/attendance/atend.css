@@ -1,0 +1,162 @@
+/* General styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Header with logo */
+header {
+  background-color: #2c3e50;
+  padding: 20px 10px;
+  color: white;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.logo-container .logo {
+  height: 60px;
+  width: auto;
+  border-radius: 10px;
+  border: 2px solid white;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+/* Attendance form */
+.attendance-form {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.attendance-form h2 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.attendance-form input {
+  width: 80%;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.attendance-buttons button {
+  padding: 10px 25px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#presentBtn {
+  background-color: #27ae60;
+}
+
+#presentBtn:hover {
+  background-color: #2ecc71;
+}
+
+#absentBtn {
+  background-color: #c0392b;
+}
+
+#absentBtn:hover {
+  background-color: #e74c3c;
+}
+
+/* Attendance table */
+.attendance-list {
+  max-width: 900px;
+  margin: 20px auto;
+  overflow-x: auto;
+}
+
+.attendance-list table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.attendance-list th,
+.attendance-list td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.attendance-list th {
+  background-color: #2c3e50;
+  color: white;
+  font-weight: 600;
+}
+
+.attendance-list tr:nth-child(even) {
+  background-color: #f5f7fa;
+}
+
+.attendance-list td button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin: 2px;
+  font-size: 0.9rem;
+}
+
+.delete-btn {
+  background-color: #7f8c8d;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #95a5a6;
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 600px) {
+  .attendance-form input {
+    width: 100%;
+  }
+
+  .attendance-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  .logo-container {
+    gap: 10px;
+  }
+}
