@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Forge AI</title>
+    <link rel="stylesheet" href="bot.css" />
+  </head>
+  <body>
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <img src="logo.png" alt="Forge Logo" />
+      <h2>The Forge AI</h2>
+      <div class="side-links">
+        <a href="#">New Chat</a>
+        <a href="#">Saved</a>
+        <a href="#">Settings</a>
+      </div>
+    </div>
+
+    <!-- CHAT AREA -->
+    <div class="chat-area">
+      <div class="chat-messages" id="chatMessages"></div>
+      <div class="input-bar">
+        <input
+          id="userInput"
+          type="text"
+          placeholder="Ask me anything about Materials Science..."
+        />
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+
+    <script src="../frontend/bot.js"></script>
+  </body>
+</html>
